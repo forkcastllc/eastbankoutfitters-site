@@ -1,0 +1,6 @@
+# Local browser profiles and repository connection staging
+.edge-test/
+.edge-mobile-test/
+.edge-*-test/
+.github-connect/
+repo-metadata-ready/
